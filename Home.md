@@ -13,6 +13,9 @@ Doesn't come with Composer. Still PHP 5.6 (no scalar typehinting) if that is imp
 
 Uses an interesting scale/precision concept of "keeping the input scale".
 
+### https://github.com/brick/math
+[BigDecimal](https://github.com/brick/math/blob/master/src/BigDecimal.php) on different engines.
+
 
 ### More?
 Add it above.
