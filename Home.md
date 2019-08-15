@@ -18,4 +18,7 @@ Uses an interesting scale/precision concept of "keeping the input scale".
 
 
 ### More?
-Add it above.
+
+See https://packagist.org/?query=decimal
+
+Or add it above.
