@@ -35,7 +35,7 @@ API level:
 - sub() is subtract()
 - mul() is multiply()
 - div() is divide()
-- mod()/rem()/pow()/shift()/ln()/exp()/log10()/sqrt() not handled yet
+- rem()/shift()/ln()/exp()/log10() not handled yet
 - parity() not handled yet
 - isEven()/isOdd() not handled yet
 - toFixed() not handled yet
