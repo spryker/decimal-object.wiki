@@ -22,3 +22,24 @@ Uses an interesting scale/precision concept of "keeping the input scale".
 See https://packagist.org/?query=decimal
 
 Or add it above.
+
+
+## Differences of this libary and php-decimal extension
+
+- We use bcmath and thus scale instead of precision.
+- We cannot use `+`/`-`/`*` arithmetic operations, we need to use methods instead.
+
+API level:
+- abs() is absolute()
+- signum() is sign()
+- sub() is subtract()
+- mul() is multiply()
+- div() is divide()
+- mod()/rem()/pow()/shift()/ln()/exp()/log10()/sqrt() not handled yet
+- parity() not handled yet
+- isEven()/isOdd() not handled yet
+- toFixed() not handled yet
+
+Static level:
+- `Decimal::sum(array|Traversable $values, int $precision = 28): Decimal` not handled yet
+- `Decimal::avg(array|Traversable $values, int $precision = 28): Decimal` not handled yet
